@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hibiki</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f0f15;
+      --surface: #181822;
+      --border: #2a2a3a;
+      --text: #f3f3f7;
+      --muted: #a8a8b8;
+      --accent: #a78bfa;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 44px 24px 64px;
+    }
+    a {
+      color: var(--accent);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.9rem;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+    }
+    .meta {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./index.html">&larr; Back to Hibiki</a></p>
+    <h1>Privacy Policy for Hibiki</h1>
+    <p class="meta">Last updated: December 13, 2026</p>
+
+    <p>
+      <strong>Hibiki</strong> is an offline-first music player for Android and Windows.
+      Your music library, playlists, listening history, and settings belong solely to you and are stored locally on your device.
+      Hibiki does not run advertisements, sell user data, or operate remote tracking/analytics servers.
+    </p>
+
+    <h2>1. Google Account &amp; YouTube Data API v3 Usage</h2>
+    <p>
+      Hibiki provides an optional feature allowing users to import playlists from their YouTube Music account using official Google Sign-In in Chrome Custom Tabs.
+    </p>
+    <ul>
+      <li>
+        <strong>Scope Requested:</strong> Hibiki only requests the read-only permission scope
+        <code>https://www.googleapis.com/auth/youtube.readonly</code>.
+      </li>
+      <li>
+        <strong>Data Accessed:</strong> Strictly playlist titles, playlist IDs, playlist cover thumbnail URLs, and track metadata inside playlists you choose to import (song title, artist/channel name, video ID, thumbnail URL, and duration).
+      </li>
+      <li>
+        <strong>How Data Is Used:</strong> This data is used solely inside Hibiki on your local device so your selected playlists appear in your Hibiki library for playback. Hibiki never edits, creates, or deletes playlists or content on your Google/YouTube account.
+      </li>
+      <li>
+        <strong>Storage &amp; Sharing:</strong> OAuth tokens and imported playlist data stay strictly inside private app storage on your device. Hibiki never transmits your Google tokens, email, or playlist data to any third-party servers.
+      </li>
+    </ul>
+
+    <div class="callout">
+      <strong>Google API Services User Data Policy (Limited Use Disclosure):</strong><br />
+      Hibiki's use and transfer to any other app of information received from Google APIs will adhere to the
+      <a href="https://developers.google.com/terms/api-data-policy" target="_blank" rel="noopener noreferrer">
+        Google API Services User Data Policy
+      </a>, including the Limited Use requirements.
+    </div>
+
+    <h2>2. Local Audio, Downloads &amp; Optional Spotify Import</h2>
+    <ul>
+      <li>
+        <strong>Local Music Files:</strong> Audio folder access is used exclusively to scan, index, and play your local audio files on-device.
+      </li>
+      <li>
+        <strong>Spotify Playlist Import:</strong> If you optionally choose to import from Spotify, sign-in credentials stay locally in the browser session on your device and can be cleared anytime.
+      </li>
+      <li>
+        <strong>Hibiki Connect (Optional LAN / Google Drive File Backup):</strong> Only transfers or reads backup files you explicitly choose between your own devices or selected backup location.
+      </li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Revoking Access</h2>
+    <ul>
+      <li>You can sign out and delete stored OAuth and browser sessions at any time inside Hibiki via <strong>Import Playlists &rarr; Clear saved browser logins</strong>.</li>
+      <li>You can delete imported playlists directly inside Hibiki, uninstall the app to erase local storage, or revoke Hibiki's read-only permission anytime from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-party Access settings</a>.</li>
+    </ul>
+
+    <h2>4. Contact</h2>
+    <p>
+      For privacy questions or support regarding Hibiki, please contact the developer via the email listed on the Google OAuth consent screen or open an issue at
+      <a href="https://github.com/prady2005/Hibiki/issues">https://github.com/prady2005/Hibiki/issues</a>.
+    </p>
+  </main>
+</body>
+</html>
